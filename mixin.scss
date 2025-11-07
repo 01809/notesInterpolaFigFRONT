@@ -1,0 +1,11 @@
+@mixin central{
+  flex-wrap: wrap; 
+      background: linear-gradient(to left, rgb(88, 88, 88), rgb(105, 104, 104), rgb(235, 227, 227));
+
+}
+
+a{
+    text-decoration: none;
+    @include central();
+}
+

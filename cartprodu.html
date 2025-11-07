@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+
+input[type="radio"]{
+    margin-top: 30%;
+}
+       
+.container{
+    
+    
+}
+
+.container input{
+    margin-left: 450px;
+    gap: -10px;
+    padding: 10px;
+    max-width: 10px;
+}
+
+        
+ #ilefter, #irighter{
+    height: 30%;
+    width: 100%;
+    border: 10px solid var(--shadowcolor--);
+  border-top-left-radius: 30px;
+  border-bottom-right-radius: 20px;
+  
+   
+ }
+
+ #ilefter{
+    margin-top: -15%;
+    margin-left: 32%;
+    width: 160px;
+     transition: margin-left 0.5 ease;
+     position: absolute;
+     background-size: cover;
+     filter: blur(2px);
+     z-index: 1;
+     display: flex;
+ }
+
+ #irighter{
+    width: 160px;
+   margin-left: 59%;
+   margin-top: 4vh;
+   transition: margin-left 0.5 ese;
+   position: absolute;
+   filter: blur(2px);
+   z-index: 1;
+   
+ }
+
+ #icenter{
+        border: 10px solid var(--shadowcolor--);
+  border-top-left-radius: 30px;
+  border-bottom-right-radius: 20px;
+  margin-left: 45%;
+  margin-top: -45vh;
+  display: flex;
+  height: 310px;
+   width: 190px;
+   transition: margin-left 0.7 ease;
+   transition: margin-top 0.5s ease;
+   
+ }
+
+ :root{
+
+        --shadowcolor--: #6e0808;
+    --backcolor--: #cac3c3f1;
+background-image: linear-gradient(to left, #cac3c3f1,#b6b0b06c,#a8a2a23f);
+    }
+
+   header{
+      margin-top: -8px;
+      margin-left: -10px;
+      height: 76px;
+      background-image: linear-gradient(to right, #200101, var(--shadowcolor--));
+      width: 100%;
+      box-shadow: 1px 2px 90px;
+    }
+
+ input[type="radio"]{
+    accent-color: var(--shadowcolor--);
+    height: 80px;
+   gap: 20px;
+ }
+
+ .input-cont input{
+    margin-left: 190px;
+margin-top: 85%
+ }
+
+ .input-cont{
+    padding: 10px;
+    padding-top: 150px;
+    margin-left: 28%;
+    margin-top: 40%;
+    display: flex;
+
+ }
+
+input#ii1:checked ~ .container-image #irighter{
+    margin-left: 57%;
+    z-index: 1;
+    height: 220px;
+ width: 120px;
+ margin-top: -5px;
+  
+}
+
+input#ii1:checked ~ .container-image #icenter{
+
+ margin-top: -45vh;
+ filter: blur(2px);
+z-index: 1;
+ margin-left: 35%;
+ height: 220px;
+ width: 120px;
+
+}
+
+input#ii1:checked ~ .container-image #ilefter{
+    filter: none;
+  
+    z-index: 2;
+    margin-left: 43%;
+     width: 220px;
+     height: 320px;
+
+}
+
+input#ii1:checked ~ .container-image #ilefter:hover{
+    transform: scale(1.5);
+}
+
+input#ii2:checked ~ .container-image #irighter{
+    margin-left: 58%;
+    z-index: 1;
+    height: 220px;
+    margin-top: 20px;
+ width: 120px;
+
+
+}
+
+input#ii2:checked ~ .container-image #icenter{
+  filter: none;
+      height: 350px;
+    z-index: 2;
+    margin-left: 45%;
+     width: 220px;
+    
+}
+
+input#ii2:checked ~ .container-image #icenter:hover{
+    transform: scale(1.5s);
+}
+
+input#ii3:checked ~ .container-image #irighter{
+    margin-left: 44%;
+    height: 330px;
+    width: 220px;
+    
+   margin-top: -10px;
+    filter: none;
+    z-index: 2;
+}
+
+input#ii3:checked ~ .container-image #icenter{
+  margin-left: 58%;
+    z-index: 1;
+    height: 220px;
+    filter: blur(3);
+ width: 120px;
+ border: none;
+ 
+ opacity: 10px;
+
+}
+
+input#ii3:checked ~ .container-image #ilefter{
+    margin-left: 32%;
+    height: 180px;
+    margin-top: 10px;
+   filter: blur(3);
+ opacity: 10px;
+
+    
+  
+}
+
+img{
+    padding-bottom: 20px;
+}
+
+.container-image{
+    margin-top: -20px;
+    margin-bottom: 10px;
+}
+
+
+    </style>
+
+</head>
+<body>
+    <header></header>
+
+   <div class="container">
+
+    
+    <input type="radio" name="option" id="ii1">
+    <input type="radio" name="option" id="ii2">
+    <input type="radio" name="option" id="ii3">
+
+
+<div class="container-image">
+    <img src="" alt="" id="irighter" >
+    <img src="" alt="" id="icenter">
+    <img src="" alt="" id="ilefter">
+    </div>
+
+   </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+$tema: escuro
+
+  @if $tema == escuro{
+      
+  }
+
+            @media screen and (max-width: 800px){
+                header{
+                    max-width: 400vw
+                    }
+            }
+                @for $i from 1 trought 3{
+                    .col -#{$i}{
+                        width: 100%
+                        background-size:  lighten($tema,$i *10% )
+                    }    
+                }
+
+                    $cores = red, green
+                    @each $nome $cor in $cores
+                         
+                
